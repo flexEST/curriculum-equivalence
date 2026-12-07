@@ -1,0 +1,28 @@
+{
+  "plans": [
+    {
+      "version": "BSIT-2024",
+      "requirements": [
+        {"id":"DatabaseCore","minimum_credits":5,"accepts":[{"course":"DB201","version":"catalog-2024"}]}
+      ]
+    },
+    {
+      "version": "BSIT-2026",
+      "requirements": [
+        {"id":"DatabaseCore","minimum_credits":5,"accepts":[{"course":"DB201","version":"catalog-2024"},{"course":"DB240","version":"catalog-2026"}]},
+        {"id":"AppliedSQL","minimum_credits":4,"accepts":[{"course":"DB201","version":"catalog-2024"}]},
+        {"id":"DataElective","minimum_credits":4,"accepts":[{"course":"DB201","version":"catalog-2024"}]},
+        {"id":"NetworkLab","minimum_credits":5,"accepts":[{"course":"NET200","version":"catalog-2026"},{"course":"NET205","version":"catalog-2026"},{"course":"NET210","version":"catalog-2026"}]},
+        {"id":"Writing","minimum_credits":3,"accepts":[{"course":"TECH110","version":"catalog-2024"}]}
+      ]
+    }
+  ],
+  "attempts": [
+    {"id":"a_old_db","course":"DB201","version":"catalog-2024","credits":5,"result":"passed"},
+    {"id":"a_modern_db","course":"DB240","version":"catalog-2026","credits":6,"result":"passed"},
+    {"id":"a_old_network","course":"NET200","version":"catalog-2024","credits":6,"result":"passed"},
+    {"id":"a_short_network","course":"NET205","version":"catalog-2026","credits":4,"result":"passed"},
+    {"id":"a_failed_lab","course":"NET210","version":"catalog-2026","credits":5,"result":"failed"},
+    {"id":"a_writing","course":"TECH110","version":"catalog-2024","credits":3,"result":"passed"}
+  ]
+}
